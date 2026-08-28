@@ -1,6 +1,6 @@
 # Hi there, I'm Hacer Aktaş 👋
 
-An enthusiastic **Electrical-Electronics Engineering Student** deeply passionate about **Power Electronics** and **Hardware Design**. I love bringing hardware concepts to life, from advanced converter topologies to multi-layer PCB design and embedded microcontroller applications.
+I am an Electrical and Electronics Engineering graduate and M.Sc. student at Sakarya University of Applied Sciences. I have hands-on experience in hardware design and embedded systems, having actively participated in multi-layer PCB design (Altium Designer, KiCad), power electronics systems, MATLAB/Simulink simulations, and microcontroller-based projects. I work across the full hardware development lifecycle—from schematic capture and Gerber/BOM generation to physical board testing—designing production-ready and functional systems.
 
 ---
 
