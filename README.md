@@ -24,6 +24,5 @@ I am an Electrical and Electronics Engineering graduate and M.Sc. student in Pow
 
 #### Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hacer-aktas-84aa49355)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hacer-aktas-84aa49355/)
 
